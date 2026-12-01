@@ -1,11 +1,39 @@
+* {
+    text-decoration: none;
+}
+
+
 body {
     font-family: 'Times New Roman';
     font-size: 24px;
-    text-decoration: none;
-
 }
-
+img {
+    width: 20%;
+    height: 20%;
+    margin: 15px;
+    box-shadow: 2px 2px blue;
+    border-radius: 5px;
+}
 .container {
     display: flex;
 }
 
+#center {
+    justify-content: center;
+    align-items: center;
+}
+
+nav a {
+    text-align: center;
+    flex: 1;
+    padding: 15px;
+    transition: 1s;
+}
+
+nav a:hover {
+   flex: 1;
+   font-size: 120%; 
+   background-color: rgb(197, 49, 49);
+   color: rgb(26, 26, 223);
+   border-radius: 5%;
+}
