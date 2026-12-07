@@ -7,14 +7,18 @@
 body {
     font-family: 'Times New Roman';
     font-size: 24px;
-    background-color: rgba(128, 128, 128, 0.651);
+
+    /* background image for the body instead of color, attachment makes it so its 'fixed' as in not scrolling up if you scroll down,
+       no repeat stops the image from repeating over and over, size makes it cover the entire background of the webpage. */
+
+    background-image: url('countryImages/background2.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 img {
-    width: 10%;
-    height: 10%;
-    margin: 15px;
-    border: solid 1px black;
-    border-radius: 5px;
+    width: 14%;
+    height: 14%;
 }
 .container {
     display: flex;
@@ -24,6 +28,9 @@ img {
     justify-content: center;
     align-items: center;
 }
+
+
+
 
 nav a {
     text-align: center;
@@ -43,22 +50,86 @@ nav a:hover {
    border: solid 2px black
 }
 
+
 #mainInfo {
-    flex: 2;
+    flex: 1.5;
     font-family: 'Gill Sans';
     font-size: 18pt;
     font-style: bold;
     flex-wrap: wrap;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    padding: 25px;
 
 }
 
-#mainInfo img {
+#homeImg {
     flex: 1;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
     flex-wrap: wrap;
+
+}
+
+#homeImg img {
+
+    flex: 1;
+    flex-wrap: wrap;
+    width: 37%;
+    height:37%;
+    margin: 5%;
+    border: solid 1px black;
+
+
+}
+
+#indexFooter {
+
+    background-color: rgb(223, 78, 78);
+    font-size: large;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#title {
+    font-size: 80px; 
+    text-align: center; 
+    flex: .85; 
+    font-weight: bold;
+    
+}
+
+#list1 {
+
+    font-family: 'Comic Sans MS', cursive, sans-serif; 
+    font-size: 34pt; 
+    font-weight: bold; 
+    text-decoration: underline; 
+    text-align: center;
+}
+/*  FOOD SECTION */
+
+#food {
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+#food a {
+    flex: 2;
+    padding: 15px;
+    transition: .15s;
+    background-color: black;
+    color: white;
+    font-size: 150%;
+ 
+  
+
+}
+
+#food a:hover {
+
+   flex: 1;
+   font-size: 160%; 
+   background-color: rgb(197, 49, 49);
+   color: rgb(35, 35, 175);
+   border-radius: 5%;
+   border: solid 2px black
 }

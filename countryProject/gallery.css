@@ -1,0 +1,57 @@
+* {
+    text-decoration: none;
+    color: black;
+}
+
+
+body {
+    font-family: 'Times New Roman';
+    font-size: 24px;
+
+    /* background image for the body instead of color, attachment makes it so its 'fixed' as in not scrolling up if you scroll down,
+       no repeat stops the image from repeating over and over, size makes it cover the entire background of the webpage. */
+
+    background-image: url('countryImages/background2.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.container {
+    display: flex;
+}
+
+#center {
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+  flex:1;
+  margin:20px;
+  border:solid 1px black;
+}
+
+.center{
+  justify-content:center;
+  align-items:center;
+}
+
+.column{
+  flex-direction: column;
+}
+img{
+  width:100%;
+}
+h3{
+  text-align:center;
+  background-color:black;
+  color:white;
+  padding:10px;  
+  margin:0px;
+}
+p{
+  padding:20px;
+}
+*{
+  font-family:Arial, Helvetica, sans-serif;
+}
