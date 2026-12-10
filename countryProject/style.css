@@ -133,3 +133,15 @@ nav a:hover {
    border-radius: 5%;
    border: solid 2px black
 }
+
+#headingA {
+    padding: 10px; 
+    text-align: center; 
+    flex: 1
+}
+
+a h2:hover {
+
+    color: rgb(35, 35, 175);
+    font-weight: bold;
+}
