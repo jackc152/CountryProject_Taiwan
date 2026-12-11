@@ -17,8 +17,8 @@ body {
     background-size: cover;
 }
 img {
-    width: 14%;
-    height: 14%;
+    width: 10%;
+    height: 10%;
 }
 .container {
     display: flex;
@@ -89,7 +89,7 @@ nav a:hover {
 }
 
 #title {
-    font-size: 80px; 
+    font-size: 55px; 
     text-align: center; 
     flex: .85; 
     font-weight: bold;
@@ -144,4 +144,16 @@ a h2:hover {
 
     color: rgb(35, 35, 175);
     font-weight: bold;
+}
+
+#titleImage {
+    border: solid 1px black; 
+    border-radius: 5px;
+}
+
+#headings1 {
+
+   font-family: 'Comic Sans MS', cursive, sans-serif; 
+   text-decoration: underline; 
+   text-align: center;
 }

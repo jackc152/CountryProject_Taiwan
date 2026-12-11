@@ -11,7 +11,7 @@ body {
     /* background image for the body instead of color, attachment makes it so its 'fixed' as in not scrolling up if you scroll down,
        no repeat stops the image from repeating over and over, size makes it cover the entire background of the webpage. */
 
-    background-image: url('countryImages/background2.jpg');
+    background-image: url('countryImages/galleryBackground.jpg');
     background-attachment: fixed;
     background-repeat: no-repeat;
     background-size: cover;
@@ -24,7 +24,6 @@ body {
 .card{
   flex: 1.5;
   margin:50px;
-  border:solid 1px black;
 }
 
 .center{
@@ -42,9 +41,10 @@ h3{
   color:white;
   padding:10px;  
   margin:0px;
+  border-radius: 150pt;
 }
 p{
-  padding:5px;
+  padding: 3px;
   font-style: italic;
   font-weight: bold;
 }
@@ -61,8 +61,10 @@ h1 {
 }
 
 img {
+  padding-top: 5px;
   width: 100%;
   height: 300px;
+  border-radius: 5%;
 
 }
 
