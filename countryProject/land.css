@@ -11,7 +11,7 @@ body {
     /* background image for the body instead of color, attachment makes it so its 'fixed' as in not scrolling up if you scroll down,
        no repeat stops the image from repeating over and over, size makes it cover the entire background of the webpage. */
 
-    background-image: url('countryImages/background2.jpg');
+    background-image: url('countryImages/landmarkback.jpg');
     background-attachment: fixed;
     background-repeat: no-repeat;
     background-size: cover;
